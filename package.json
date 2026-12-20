@@ -1,5 +1,5 @@
 {
-  "name": "مختبر-الاسرة",
+  "name": "osra-lab-app",
   "productName": "مختبر الاسرة",
   "version": "1.0.0",
   "description": "مختبر الاسرة - Built with HTML to EXE Studio",
@@ -10,12 +10,13 @@
     "build": "electron-builder --win"
   },
   "build": {
-    "appId": "com.smartstudio.مختبر-الاسرة",
+    "appId": "com.smartstudio.osralab",
     "productName": "مختبر الاسرة",
     "win": {
       "target": [
         "portable"
-      ]
+      ],
+      "artifactName": "Osra-Lab-Portable-${version}.${ext}"
     },
     "nsis": {
       "oneClick": false,
